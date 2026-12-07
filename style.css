@@ -84,11 +84,12 @@ dialog button {
   .declaration { row-gap: .85rem; padding-block: .85rem; }
 }
 @media (max-width: 759px) {
-  main { width: min(88%, 35rem); margin-block: 1.65rem; }
-  body { line-height: 1.52; }
-  .subtitle { margin-block: .35em .65em; }
-  .opening, .declaration { grid-template-columns: 1fr; }
-  .opening { gap: .45rem; }
+  main { width: 93%; margin-block: 1.25rem; }
+  body { font-size: clamp(.875rem, 3.65vw, .9375rem); line-height: 1.43; }
+  .subtitle { font-size: clamp(1.38rem, 5.6vw, 1.7rem); margin-block: .35em .65em; }
+  .opening { grid-template-columns: max-content minmax(0, 1fr); gap: .85rem; }
   .opening p + p { margin-top: .3em; }
-  .declaration { row-gap: 1.2rem; }
+  .declaration { gap: 1.2rem clamp(.8rem, 3.8vw, 1.8rem); }
+  .declaration p { hyphens: auto; overflow-wrap: break-word; }
+  .ordinal { white-space: nowrap; }
 }
